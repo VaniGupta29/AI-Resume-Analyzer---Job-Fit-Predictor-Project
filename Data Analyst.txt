@@ -1,0 +1,13 @@
+Data Analyst
+Company: ABC Analytics Pvt Ltd
+Location: India
+Job Description
+We are looking for a Data Analyst to interpret data and turn it into information.
+Responsibilities
+- Analyze large datasets
+- Create dashboards
+- Generate reports
+Requirements
+- SQL, Ms 365 suite expertise
+- Power BI/Tableau
+- Basic Python
